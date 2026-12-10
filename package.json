@@ -1,0 +1,26 @@
+{
+  "name": "campus-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CAMPUS – An AI-Powered Educational Social Networking and Learning Platform",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "migrate": "npm --prefix server run migrate",
+    "test": "npm --prefix server test",
+    "start": "npm --prefix server start"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
