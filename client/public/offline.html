@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline – CAMPUS</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+        background: #F0F2F5;
+        color: #050505;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 32px 24px;
+        max-width: 420px;
+        text-align: center;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+      }
+      h1 { color: #1877F2; margin: 0 0 8px; font-size: 22px; }
+      p { color: #65676B; font-size: 15px; line-height: 1.5; margin: 0 0 20px; }
+      button {
+        background: #1877F2;
+        color: #fff;
+        border: 0;
+        padding: 10px 20px;
+        border-radius: 6px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>You are offline</h1>
+      <p>CAMPUS could not reach the network. Private chats, documents, and live feeds require an active connection. Reconnect and try again.</p>
+      <button onclick="window.location.reload()">Retry Connection</button>
+    </div>
+  </body>
+</html>
